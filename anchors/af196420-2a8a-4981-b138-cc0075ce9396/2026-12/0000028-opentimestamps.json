@@ -1,0 +1,12 @@
+{
+  "entity_id": "af196420-2a8a-4981-b138-cc0075ce9396",
+  "anchored_chain_index": 28,
+  "anchored_chain_link_hash": "9fe4900fa84da9241ae9e1272bb20f36a09ce7911d0cb711bef70f3e6b18546c",
+  "tsa_provider": "opentimestamps",
+  "provider_is_qualified": false,
+  "tsa_timestamp": "2026-12-01T06:00:02.121Z",
+  "tsa_serial": null,
+  "tsa_response_b64": "8AiwATIk7rTvEgjwINQZoBGOzRTF2wKOSSTvLs4PEAWPWqf1rnX6KX/yUenICPAQ3ZkJnTUTR7OSwEMOrSHNCwjwIBNiO/1B1pcI2z8pDTEyhx1xNyRgjsAI6Me83WdXPwD4CPAgQFV2pH9uU/RNC9eNnVsiHk/ViKPZkFgEqGK4fwxPPhUI8SBBnGJSDbVOCSm9Lr3Bn0NX5aOc0XU0YH/K1QCo7a62+AjwIO2MdKmYUM68kVXbViGbbeo5BK21X/GmYG8gLlZSlWYyCPEEaw5iYvAIih6COL4QvKoAg9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZw==",
+  "anchor_trigger": "monthly_cron",
+  "published_at": "2026-12-01T06:00:02.205Z"
+}
