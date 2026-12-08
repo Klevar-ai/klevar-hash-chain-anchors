@@ -1,0 +1,12 @@
+{
+  "entity_id": "32c000cd-b2d0-4741-bd71-ff51a6d6b7b8",
+  "anchored_chain_index": 1,
+  "anchored_chain_link_hash": "3ae7314ae0571411cd86426e40112c9f20a4ecc6ee0910f4ffbfff724b8ed705",
+  "tsa_provider": "freetsa",
+  "provider_is_qualified": false,
+  "tsa_timestamp": "2026-04-25T12:00:00.000Z",
+  "tsa_serial": "beef",
+  "tsa_response_b64": "dHNyLWZyZWV0c2E=",
+  "anchor_trigger": "manual",
+  "published_at": "2026-12-08T14:55:30.617Z"
+}
