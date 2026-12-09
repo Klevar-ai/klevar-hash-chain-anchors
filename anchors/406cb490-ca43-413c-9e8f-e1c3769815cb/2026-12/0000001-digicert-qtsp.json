@@ -1,0 +1,12 @@
+{
+  "entity_id": "406cb490-ca43-413c-9e8f-e1c3769815cb",
+  "anchored_chain_index": 1,
+  "anchored_chain_link_hash": "7b3c65eec236ff2ec70e302c98079f534bf4fc14d94dae3e40171279e1afaa0d",
+  "tsa_provider": "digicert_qtsp",
+  "provider_is_qualified": true,
+  "tsa_timestamp": "2026-04-25T12:00:00.000Z",
+  "tsa_serial": "aabbccdd",
+  "tsa_response_b64": "dHNyLWRpZ2ljZXJ0X3F0c3A=",
+  "anchor_trigger": "manual",
+  "published_at": "2026-12-09T13:11:28.760Z"
+}
