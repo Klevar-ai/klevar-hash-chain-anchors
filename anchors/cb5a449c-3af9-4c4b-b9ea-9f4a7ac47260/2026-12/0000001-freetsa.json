@@ -1,0 +1,12 @@
+{
+  "entity_id": "cb5a449c-3af9-4c4b-b9ea-9f4a7ac47260",
+  "anchored_chain_index": 1,
+  "anchored_chain_link_hash": "cade665074d834be5f62fc7adcb6c44f18ebd20fc50436e19cabac81876c184d",
+  "tsa_provider": "freetsa",
+  "provider_is_qualified": false,
+  "tsa_timestamp": "2026-04-25T12:00:00.000Z",
+  "tsa_serial": "aabbccdd",
+  "tsa_response_b64": "dHNyLWZyZWV0c2E=",
+  "anchor_trigger": "manual",
+  "published_at": "2026-12-09T12:59:32.934Z"
+}
