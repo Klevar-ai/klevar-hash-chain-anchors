@@ -1,0 +1,12 @@
+{
+  "entity_id": "e31c0f68-cd6c-4f96-a19e-914e8d62da6d",
+  "anchored_chain_index": 1,
+  "anchored_chain_link_hash": "d58470e975c563d48d6538237a298a98f4405d4bbe792e713177b0eb859b7279",
+  "tsa_provider": "freetsa",
+  "provider_is_qualified": false,
+  "tsa_timestamp": "2026-04-25T12:00:00.000Z",
+  "tsa_serial": "cafe",
+  "tsa_response_b64": "dHNyLWZyZWV0c2E=",
+  "anchor_trigger": "manual",
+  "published_at": "2026-12-09T16:11:19.089Z"
+}
