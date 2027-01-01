@@ -1,0 +1,12 @@
+{
+  "entity_id": "af196420-2a8a-4981-b138-cc0075ce9396",
+  "anchored_chain_index": 45,
+  "anchored_chain_link_hash": "be5e2f978ea1d33994308babf4fd9ac455fd1d4990c8d668ccce07abcb0acf51",
+  "tsa_provider": "opentimestamps",
+  "provider_is_qualified": false,
+  "tsa_timestamp": "2027-01-01T06:00:02.366Z",
+  "tsa_serial": null,
+  "tsa_response_b64": "8AiFCyr75KTCTgjwEHonIOSqalM2VcuoSdHrTLgI8SBMTuyqNKOmWc6xlM2l/3t8dLmTrHObveLqCEfNggecJwjxIErTAPxYsLl8UdQrYUbNr1UvMQp2fGvD1uDEG9Z+tWByCPEEazdA4vAIOTb07hrS1qwAg9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZw==",
+  "anchor_trigger": "monthly_cron",
+  "published_at": "2027-01-01T06:00:02.561Z"
+}
